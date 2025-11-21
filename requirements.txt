@@ -1,0 +1,23 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+requests
+
+# Text Emotion (HuggingFace)
+transformers
+torch
+
+# Image Processing (Face)
+opencv-python-headless
+mediapipe==0.10.14
+
+# Audio Processing (Voice)
+soundfile
+librosa
+numpy
+scipy
+
+# Utilities
+Pillow
+python-dotenv
